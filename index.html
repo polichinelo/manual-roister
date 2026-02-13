@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roister Maintenance | Premium Manual</title>
+    
+    <!-- Google Fonts: Outfit & Inter for that Premium Tech feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Phosphor Icons - clean and modern) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Blur Background Elements -->
+        <div class="ambient-light light-1"></div>
+        <div class="ambient-light light-2"></div>
+
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar glass-panel">
+            <div class="brand">
+                <div class="logo-icon"><i class="ph-fill ph-wrench"></i></div>
+                <div class="brand-text">
+                    <h1>Roister</h1>
+                    <span>Maintenance</span>
+                </div>
+            </div>
+
+            <ul class="nav-links">
+                <li class="active" data-target="dashboard">
+                    <i class="ph ph-squares-four"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li class="section-title">EQUIPAMENTOS</li>
+                <li data-target="cooking">
+                    <i class="ph ph-fire"></i>
+                    <span>Cocção (Fornos/Frit)</span>
+                </li>
+                <li data-target="cold-chain">
+                    <i class="ph ph-snowflake"></i>
+                    <span>Cadeia de Frio</span>
+                </li>
+                <li data-target="washing">
+                    <i class="ph ph-waves"></i>
+                    <span>Higienização</span>
+                </li>
+                <li data-target="exhaust">
+                    <i class="ph ph-fan"></i>
+                    <span>Exaustão</span>
+                </li>
+                
+                <li class="section-title">INFRAESTRUTURA</li>
+                <li data-target="electrical">
+                    <i class="ph ph-lightning"></i>
+                    <span>Elétrica</span>
+                </li>
+                <li data-target="hydraulic">
+                    <i class="ph ph-drop"></i>
+                    <span>Hidráulica & Gás</span>
+                </li>
+                <li data-target="civil">
+                    <i class="ph ph-wall"></i>
+                    <span>Civil & Pintura</span>
+                </li>
+
+                <li class="section-title">GESTÃO</li>
+                <li data-target="protocols">
+                    <i class="ph ph-clipboard-text"></i>
+                    <span>Protocolos & SLAs</span>
+                </li>
+            </ul>
+
+            <div class="user-profile">
+                <div class="user-avatar"><i class="ph-fill ph-user"></i></div>
+                <div class="user-info">
+                    <p>Equipe Técnica</p>
+                    <span>Logado</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h2 id="page-title">Visão Geral</h2>
+                <div class="actions">
+                    <button class="btn-icon"><i class="ph ph-bell"></i></button>
+                    <button class="btn-icon"><i class="ph ph-gear"></i></button>
+                </div>
+            </header>
+
+            <div id="content-area" class="content-scroll">
+                <!-- Dynamic Content Injected Here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

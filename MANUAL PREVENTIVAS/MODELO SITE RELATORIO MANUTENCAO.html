@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Manutenção & Facility Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .active-nav { background-color: #e2e8f0; border-right: 4px solid #1e293b; color: #0f172a; font-weight: 600; }
+        .content-section { display: none; animation: fadeIn 0.3s ease-in-out; }
+        .content-section.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        /* Custom Scrollbar for sleek look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 h-screen overflow-hidden flex">
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="w-64 bg-white border-r border-slate-200 flex flex-col h-full shadow-lg z-10 hidden md:flex">
+        <div class="p-6 border-b border-slate-100">
+            <h1 class="text-xl font-bold text-slate-900 tracking-tight flex items-center gap-2">
+                <i class="fa-solid fa-gears text-blue-600"></i> TechService
+            </h1>
+            <p class="text-xs text-slate-500 mt-1">Gestão de Ativos & FM</p>
+        </div>
+        
+        <nav class="flex-1 overflow-y-auto py-4">
+            <ul class="space-y-1">
+                <li>
+                    <button onclick="showSection('dashboard')" class="w-full text-left px-6 py-3 text-slate-600 hover:bg-slate-50 transition-colors active-nav" id="nav-dashboard">
+                        <i class="fa-solid fa-chart-line w-6"></i> Visão Executiva
+                    </button>
+                </li>
+                <li>
+                    <button onclick="showSection('compliance')" class="w-full text-left px-6 py-3 text-slate-600 hover:bg-slate-50 transition-colors" id="nav-compliance">
+                        <i class="fa-solid fa-scale-balanced w-6"></i> Legal & Riscos
+                    </button>
+                </li>
+                <li>
+                    <button onclick="showSection('equipments')" class="w-full text-left px-6 py-3 text-slate-600 hover:bg-slate-50 transition-colors" id="nav-equipments">
+                        <i class="fa-solid fa-temperature-arrow-down w-6"></i> Equipamentos
+                    </button>
+                </li>
+                <li>
+                    <button onclick="showSection('management')" class="w-full text-left px-6 py-3 text-slate-600 hover:bg-slate-50 transition-colors" id="nav-management">
+                        <i class="fa-solid fa-users-gear w-6"></i> Gestão & SLA
+                    </button>
+                </li>
+                <li>
+                    <button onclick="showSection('kpis')" class="w-full text-left px-6 py-3 text-slate-600 hover:bg-slate-50 transition-colors" id="nav-kpis">
+                        <i class="fa-solid fa-chart-pie w-6"></i> Indicadores (KPIs)
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="p-4 border-t border-slate-100">
+            <div class="bg-blue-50 rounded-lg p-4">
+                <p class="text-xs font-semibold text-blue-800 mb-1">Status do Sistema</p>
+                <div class="flex items-center gap-2 text-xs text-blue-600">
+                    <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                    Operacional
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MOBILE HEADER -->
+    <div class="md:hidden absolute top-0 w-full bg-white border-b border-slate-200 p-4 flex justify-between items-center z-20">
+        <h1 class="font-bold text-slate-900"><i class="fa-solid fa-gears text-blue-600"></i> TechService</h1>
+        <button onclick="toggleMobileMenu()" class="text-slate-600"><i class="fa-solid fa-bars text-xl"></i></button>
+    </div>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-1 h-full overflow-y-auto p-6 md:p-10 pt-20 md:pt-10 scroll-smooth" id="main-content">
+        
+        <!-- SECTION: DASHBOARD (INTRO) -->
+        <section id="dashboard" class="content-section active max-w-5xl mx-auto">
+            <div class="mb-8">
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Relatório Executivo</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2">Gestão Estratégica de Manutenção</h2>
+                <p class="text-slate-500 mt-4 text-lg leading-relaxed">
+                    A operação de Food Service é um ecossistema onde engenharia e segurança alimentar colidem. 
+                    Este portal consolida as diretrizes para transitar de uma postura <span class="text-red-500 font-semibold">Reativa</span> (custo alto, risco) para uma <span class="text-green-600 font-semibold">Proativa</span> (eficiência, lucro).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-red-600 mb-4">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-800">Risco Regulatório</h3>
+                    <p class="text-sm text-slate-500 mt-2">A conformidade com RDC 216 e ABNT não é opcional. Negligência resulta em interdição e responsabilidade civil.</p>
+                    <button onclick="showSection('compliance')" class="text-blue-600 text-sm font-semibold mt-4 hover:underline">Ver Normas &rarr;</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-4">
+                        <i class="fa-solid fa-money-bill-trend-up"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-800">Impacto Financeiro</h3>
+                    <p class="text-sm text-slate-500 mt-2">Manutenção preventiva protege a margem de lucro. Equipamentos mal calibrados consomem mais energia e ingredientes.</p>
+                    <button onclick="showSection('kpis')" class="text-blue-600 text-sm font-semibold mt-4 hover:underline">Ver KPIs &rarr;</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600 mb-4">
+                        <i class="fa-solid fa-check-double"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-800">Confiabilidade</h3>
+                    <p class="text-sm text-slate-500 mt-2">Metodologias Preditivas e Preventivas garantem que a operação não pare no horário de pico.</p>
+                    <button onclick="showSection('equipments')" class="text-blue-600 text-sm font-semibold mt-4 hover:underline">Ver Ativos &rarr;</button>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-xl p-8 shadow-lg">
+                <h3 class="text-xl font-bold mb-4">O Novo Paradigma</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="border-l-4 border-red-500 pl-4">
+                        <h4 class="font-bold text-red-400 mb-1">Modelo Antigo (Reativo)</h4>
+                        <p class="text-slate-300 text-sm">"Quebra-conserta". Custo imprevisível, horas extras, perda de mercadoria, stress da equipe.</p>
+                    </div>
+                    <div class="border-l-4 border-green-500 pl-4">
+                        <h4 class="font-bold text-green-400 mb-1">Modelo Novo (Engenharia)</h4>
+                        <p class="text-slate-300 text-sm">Baseado em dados, IoT e POPs. Custo controlado, MTBF alto, conformidade total.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: COMPLIANCE -->
+        <section id="compliance" class="content-section max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+                <i class="fa-solid fa-gavel text-slate-400"></i> Legal & Normativo
+            </h2>
+            
+            <div class="space-y-6">
+                <!-- RDC 216 -->
+                <div class="bg-white rounded-xl border-l-4 border-orange-500 shadow-sm p-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">ANVISA RDC nº 216/2004</h3>
+                            <span class="bg-orange-100 text-orange-800 text-xs font-bold px-2 py-1 rounded mt-1 inline-block">Mandatório</span>
+                        </div>
+                        <i class="fa-solid fa-utensils text-orange-200 text-4xl"></i>
+                    </div>
+                    <p class="text-slate-600 mt-4">A manutenção não é dissociável da higiene. A norma exige <strong>POPs (Procedimentos Operacionais Padronizados)</strong> documentados.</p>
+                    <ul class="mt-4 space-y-2 text-sm text-slate-700">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-exclamation text-orange-500"></i> <strong>POP de Higienização:</strong> Detalhar o "como", "quando" e "com que".</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-exclamation text-orange-500"></i> <strong>POP de Manutenção:</strong> Exige registros auditáveis e calibração de instrumentos.</li>
+                    </ul>
+                </div>
+
+                <!-- ABNT NBR 14518 -->
+                <div class="bg-white rounded-xl border-l-4 border-red-600 shadow-sm p-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">ABNT NBR 14518: Exaustão</h3>
+                            <span class="bg-red-100 text-red-800 text-xs font-bold px-2 py-1 rounded mt-1 inline-block">Risco de Incêndio</span>
+                        </div>
+                        <i class="fa-solid fa-fire text-red-200 text-4xl"></i>
+                    </div>
+                    <p class="text-slate-600 mt-4">O acúmulo de gordura nos dutos é o principal combustível para incêndios. A norma distingue limpeza de manutenção mecânica.</p>
+                    <div class="mt-4 bg-slate-50 p-4 rounded-lg text-sm border border-slate-200">
+                        <strong>Periodicidade Crítica:</strong> Cozinhas de alto volume podem exigir limpeza mensal ou trimestral. Exige laudo técnico.
+                    </div>
+                </div>
+
+                <!-- Gás e Civil -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-xl border border-slate-200 p-6">
+                        <h4 class="font-bold text-slate-800 mb-2"><i class="fa-solid fa-wind text-blue-500"></i> Rede de Gás (NBR 15526)</h4>
+                        <p class="text-sm text-slate-600">Exige testes de estanqueidade periódicos (anual) e ventilação permanente para evitar monóxido de carbono.</p>
+                    </div>
+                    <div class="bg-white rounded-xl border border-slate-200 p-6">
+                        <h4 class="font-bold text-slate-800 mb-2"><i class="fa-solid fa-building text-gray-500"></i> Infra Civil</h4>
+                        <p class="text-sm text-slate-600">Pisos, paredes e tetos devem ser íntegros. Manutenção de azulejos e pinturas é sanitária, não estética.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: EQUIPAMENTOS -->
+        <section id="equipments" class="content-section max-w-6xl mx-auto">
+             <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+                <i class="fa-solid fa-microchip text-slate-400"></i> Ativos Críticos
+            </h2>
+            <p class="mb-8 text-slate-600">Protocolos técnicos para as principais famílias de equipamentos.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Card Cocção -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-orange-50 p-4 border-b border-orange-100 flex justify-between items-center">
+                        <h3 class="font-bold text-orange-900">Cocção (Fornos & Fritadeiras)</h3>
+                        <i class="fa-solid fa-fire-burner text-orange-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h4 class="font-bold text-slate-700 text-sm mb-2">Fornos Combinados</h4>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4">
+                                <li><strong>Vedação:</strong> Inspeção semanal das gaxetas. Limpeza só com detergente neutro.</li>
+                                <li><strong>Descalcificação:</strong> Mandatório para evitar queima de resistências.</li>
+                                <li><strong>Sonda de Núcleo:</strong> Calibração trimestral.</li>
+                            </ul>
+                        </div>
+                        <div class="border-t border-slate-100 pt-4">
+                            <h4 class="font-bold text-slate-700 text-sm mb-2">Fritadeiras</h4>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4">
+                                <li><strong>Boil-Out:</strong> Fervura semanal para remover carvão das resistências.</li>
+                                <li><strong>Hi-Limit:</strong> Teste de segurança do termostato (corte a 230°C).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Frio -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-blue-50 p-4 border-b border-blue-100 flex justify-between items-center">
+                        <h3 class="font-bold text-blue-900">Refrigeração (Cadeia de Frio)</h3>
+                        <i class="fa-solid fa-snowflake text-blue-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-red-500 font-bold mb-3 uppercase">Impacto direto no CMV (Perda de Estoque)</p>
+                        <ul class="text-sm text-slate-600 space-y-3">
+                            <li class="flex gap-2">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <div><strong>Condensadores:</strong> Limpeza mensal das aletas. A sujeira bloqueia troca de calor e queima o compressor.</div>
+                            </li>
+                            <li class="flex gap-2">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <div><strong>Evaporadores:</strong> Verificar ventiladores e degelo. Gelo bloqueando a colmeia = falha no degelo ou dreno.</div>
+                            </li>
+                            <li class="flex gap-2">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <div><strong>Preditiva:</strong> Análise de óleo e vibração em grandes compressores.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                 <!-- Card Infra -->
+                 <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="bg-slate-50 p-4 border-b border-slate-100 flex justify-between items-center">
+                        <h3 class="font-bold text-slate-900">Elétrica & Hidráulica</h3>
+                        <i class="fa-solid fa-bolt text-yellow-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <h4 class="font-bold text-slate-700 text-sm">Elétrica</h4>
+                                <p class="text-xs text-slate-500 mt-1">Termografia anual para achar "pontos quentes". Reaperto de conexões em disjuntores.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-700 text-sm">Caixa de Gordura</h4>
+                                <p class="text-xs text-slate-500 mt-1">Limpeza semanal/mensal. Evitar transbordamento e multas ambientais.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION: GESTÃO -->
+        <section id="management" class="content-section max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+                <i class="fa-solid fa-clipboard-check text-slate-400"></i> Gestão de Equipes (SLA & RACI)
+            </h2>
+
+            <!-- SLA Matrix -->
+            <div class="mb-10">
+                <h3 class="text-lg font-bold text-slate-800 mb-4">Matriz de Prioridade (SLA)</h3>
+                <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+                    <table class="w-full text-sm text-left text-slate-600">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-50 border-b border-slate-200">
+                            <tr>
+                                <th class="px-6 py-3">Nível</th>
+                                <th class="px-6 py-3">Definição</th>
+                                <th class="px-6 py-3">Exemplos</th>
+                                <th class="px-6 py-3">Tempo Resposta</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b hover:bg-slate-50">
+                                <td class="px-6 py-4 font-bold text-red-600">P1 - Crítica</td>
+                                <td class="px-6 py-4">Risco à vida ou parada total.</td>
+                                <td class="px-6 py-4">Vazamento gás, Fogo, Sem Energia, Câmara Fria parada.</td>
+                                <td class="px-6 py-4 font-bold">Imediato (0-2h)</td>
+                            </tr>
+                            <tr class="bg-white border-b hover:bg-slate-50">
+                                <td class="px-6 py-4 font-bold text-orange-500">P2 - Urgente</td>
+                                <td class="px-6 py-4">Impacta produção, mas há backup.</td>
+                                <td class="px-6 py-4">Fritadeira parada (tendo outra), Máquina Gelo.</td>
+                                <td class="px-6 py-4">4 a 8 horas</td>
+                            </tr>
+                            <tr class="bg-white border-b hover:bg-slate-50">
+                                <td class="px-6 py-4 font-bold text-blue-500">P3 - Rotina</td>
+                                <td class="px-6 py-4">Desconforto, não para operação.</td>
+                                <td class="px-6 py-4">Lâmpada queimada, Torneira pingando.</td>
+                                <td class="px-6 py-4">24 a 48 horas</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- RACI Explanation -->
+            <div class="bg-indigo-50 rounded-xl p-6 border border-indigo-100">
+                <h3 class="text-lg font-bold text-indigo-900 mb-2">Protocolo Roister de Comunicação</h3>
+                <p class="text-indigo-800 mb-4 text-sm">A comunicação deve ser precisa. Eliminar "O forno não funciona". Usar "Forno com Erro 34".</p>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-center">
+                    <div class="bg-white p-3 rounded shadow-sm">
+                        <strong class="block text-indigo-600">R</strong>
+                        <span class="text-xs text-slate-500">Responsible (Executa)</span>
+                    </div>
+                    <div class="bg-white p-3 rounded shadow-sm">
+                        <strong class="block text-indigo-600">A</strong>
+                        <span class="text-xs text-slate-500">Accountable (Garante)</span>
+                    </div>
+                    <div class="bg-white p-3 rounded shadow-sm">
+                        <strong class="block text-indigo-600">C</strong>
+                        <span class="text-xs text-slate-500">Consulted (Ajuda)</span>
+                    </div>
+                    <div class="bg-white p-3 rounded shadow-sm">
+                        <strong class="block text-indigo-600">I</strong>
+                        <span class="text-xs text-slate-500">Informed (Ciente)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: KPIs -->
+        <section id="kpis" class="content-section max-w-5xl mx-auto">
+             <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+                <i class="fa-solid fa-chart-pie text-slate-400"></i> Indicadores de Desempenho
+            </h2>
+            <p class="mb-8 text-slate-600">Não se gerencia o que não se mede. KPIs essenciais para a diretoria.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- MTBF -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm relative overflow-hidden">
+                    <div class="absolute right-0 top-0 h-full w-2 bg-green-500"></div>
+                    <h3 class="text-sm font-bold text-slate-500 uppercase tracking-wider">MTBF</h3>
+                    <p class="text-2xl font-bold text-slate-800">Mean Time Between Failures</p>
+                    <div class="mt-4 text-sm text-slate-600">
+                        <p class="font-mono bg-slate-100 p-2 rounded mb-2">Fórmula: (Tempo Total Operação) / (Nº Falhas)</p>
+                        <p><strong class="text-green-600">Objetivo: AUMENTAR.</strong> Indica alta confiabilidade.</p>
+                    </div>
+                </div>
+
+                <!-- MTTR -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm relative overflow-hidden">
+                    <div class="absolute right-0 top-0 h-full w-2 bg-red-500"></div>
+                    <h3 class="text-sm font-bold text-slate-500 uppercase tracking-wider">MTTR</h3>
+                    <p class="text-2xl font-bold text-slate-800">Mean Time To Repair</p>
+                    <div class="mt-4 text-sm text-slate-600">
+                        <p class="font-mono bg-slate-100 p-2 rounded mb-2">Fórmula: (Tempo Indisponível) / (Nº Falhas)</p>
+                        <p><strong class="text-red-600">Objetivo: DIMINUIR.</strong> Indica eficiência da equipe técnica.</p>
+                    </div>
+                </div>
+
+                <!-- CMF -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm relative overflow-hidden md:col-span-2">
+                    <h3 class="text-sm font-bold text-slate-500 uppercase tracking-wider">CMF</h3>
+                    <p class="text-2xl font-bold text-slate-800">Custo de Manutenção sobre Faturamento</p>
+                    <div class="mt-4 flex items-center gap-4">
+                        <div class="w-full bg-slate-200 rounded-full h-4">
+                            <div class="bg-blue-600 h-4 rounded-full" style="width: 4%"></div>
+                        </div>
+                        <span class="font-bold text-slate-700">4%</span>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2">Valores acima de 3-4% indicam envelhecimento excessivo dos ativos ou ineficiência severa.</p>
+                </div>
+            </div>
+
+            <div class="mt-10 bg-slate-800 rounded-xl p-8 text-white text-center">
+                <h3 class="text-2xl font-bold mb-2">Tecnologia CMMS</h3>
+                <p class="text-slate-300 mb-6">Abandone o papel. Use software para rastreabilidade.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="bg-slate-700 px-4 py-2 rounded-full text-sm">Tractian (IoT)</span>
+                    <span class="bg-slate-700 px-4 py-2 rounded-full text-sm">Engeman</span>
+                    <span class="bg-slate-700 px-4 py-2 rounded-full text-sm">Produttivo</span>
+                    <span class="bg-slate-700 px-4 py-2 rounded-full text-sm">Field Control</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.content-section').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Show target section
+            document.getElementById(sectionId).classList.add('active');
+
+            // Update Nav State (Desktop)
+            document.querySelectorAll('nav button').forEach(btn => {
+                btn.classList.remove('active-nav');
+            });
+            const navBtn = document.getElementById('nav-' + sectionId);
+            if(navBtn) navBtn.classList.add('active-nav');
+
+            // Scroll to top
+            document.getElementById('main-content').scrollTop = 0;
+            
+            // Close mobile menu if open
+            const aside = document.querySelector('aside');
+            if (!aside.classList.contains('hidden') && window.innerWidth < 768) {
+                aside.classList.add('hidden');
+            }
+        }
+
+        function toggleMobileMenu() {
+            const aside = document.querySelector('aside');
+            aside.classList.toggle('hidden');
+            aside.classList.add('fixed', 'inset-y-0', 'left-0', 'z-50'); // Ensure it covers content on mobile
+        }
+    </script>
+</body>
+</html>

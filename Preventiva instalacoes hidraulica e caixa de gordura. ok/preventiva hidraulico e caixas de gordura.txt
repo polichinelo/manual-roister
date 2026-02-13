@@ -1,0 +1,204 @@
+Relatório Técnico de Engenharia de Manutenção: Gestão de Ativos Hidrossanitários e Controle de Efluentes Gordurosos
+1. Introdução à Gestão de Ativos Hidráulicos e Sanitários
+A integridade funcional das edificações modernas depende intrinsecamente da confiabilidade de seus sistemas hidrossanitários. No contexto da gestão predial, seja ela voltada para operações comerciais de alto desempenho — como o setor de food service exemplificado pelas operações do grupo Roister — ou para a administração de carteiras imobiliárias residenciais, como no caso da Penteado Imóveis em Canoas, a manutenção preventiva transcende a mera conservação. Ela se estabelece como um imperativo técnico, econômico e legal. Este relatório técnico, elaborado com rigor de engenharia, visa fornecer um compêndio exaustivo sobre a manutenção de sistemas hidráulicos de água fria, quente e, com ênfase crítica, nos sistemas de tratamento primário de esgoto, especificamente as caixas de gordura.
+A abordagem adotada neste documento rejeita a visão simplista da manutenção como uma resposta a falhas ("quebrou, consertou"). Em vez disso, alinha-se aos preceitos da Engenharia de Confiabilidade e da Gestão de Facilidades (Facility Management), onde o objetivo é a disponibilidade total dos sistemas, a mitigação de riscos ambientais e a preservação do valor do ativo imobiliário ao longo de sua Vida Útil de Projeto (VUP). A análise considera as especificidades climáticas e regulatórias do Rio Grande do Sul, particularmente as normativas da Companhia Riograndense de Saneamento (CORSAN) e o Código de Limpeza Urbana do município de Canoas, criando um protocolo adaptado à realidade local.
+O escopo deste trabalho abrange desde a fundamentação teórica dos materiais e fenômenos hidráulicos até a descrição minuciosa de Procedimentos Operacionais Padrão (POPs). Serão detalhadas as distinções cruciais entre a manutenção de infraestruturas comerciais, que operam sob carga intensiva de efluentes gordurosos, e as demandas residenciais, onde a periodicidade e a tipologia das intervenções assumem características distintas. A base normativa repousa sobre as NBRs da Associação Brasileira de Normas Técnicas (ABNT), garantindo que todas as diretrizes aqui contidas possuam respaldo técnico e jurídico.
+1.1 Contextualização Operacional e Demandas Específicas
+A necessidade deste relatório surge da observação de padrões de desgaste e falhas recorrentes em sistemas prediais que não são submetidos a um regime de manutenção estruturado. Nos arquivos de gestão analisados, identificam-se dois perfis de demanda que nortearão a segmentação deste plano:
+O primeiro perfil é o Comercial Intensivo, ilustrado pelas atividades de manutenção nas unidades "Roister Barra" e "Roister 24". Nestes ambientes, o sistema hidrossanitário é submetido a um estresse contínuo. Equipamentos de cozinha industrial, máquinas de gelo e, principalmente, a geração massiva de resíduos lipídicos exigem um controle rigoroso. A falha de uma caixa de gordura em um restaurante não é apenas um inconveniente; é um risco sanitário que pode levar à interdição do estabelecimento e multas severas. A gestão de tarefas via sistemas como o "Jarvis" ou planilhas de controle, com responsáveis técnicos designados (como Pedro Mathia Giuriolo e Volmir Jose Caracio citados nos registros), demonstra uma tentativa de organização que este relatório visa aprimorar e protocolar.
+O segundo perfil é o Residencial Difuso, caracterizado pela gestão de imóveis locados ou condomínios residenciais, como os administrados pela Penteado Imóveis na região de Canoas (Rua Luis Alberto Ribeiro de Castro). Aqui, o desafio é a dispersão da responsabilidade e a variabilidade do uso. O inquilino muitas vezes desconhece suas obrigações de manutenção rotineira, e o proprietário pode negligenciar a infraestrutura oculta até que ocorra uma infiltração catastrófica. O foco, neste caso, recai sobre a durabilidade a longo prazo, a prevenção de danos estruturais por vazamentos ocultos e a conformidade com as leis de inquilinato e códigos de posturas municipais.
+2. Arcabouço Normativo e Legal
+A fundamentação de qualquer plano de manutenção predial deve estar alicerçada na legislação vigente. A ignorância das normas técnicas não exime gestores, síndicos ou proprietários de responsabilidade civil e criminal em casos de acidentes ou danos ambientais. A seguir, detalha-se o ecossistema normativo aplicável.
+2.1 ABNT NBR 5674: O Sistema de Gestão de Manutenção
+A norma mãe para este relatório é a ABNT NBR 5674:2012 - Manutenção de edificações — Requisitos para o sistema de gestão de manutenção. Esta norma estabelece que a manutenção não pode ser improvisada; ela deve seguir um programa formal. Segundo a NBR 5674, a manutenção é definida como o conjunto de atividades a serem realizadas para conservar ou recuperar a capacidade funcional da edificação e de seus sistemas constituintes de atender às necessidades e segurança dos seus usuários.
+O ponto central desta norma é a obrigatoriedade do Planejamento Anual. O gestor deve prever, orçamentar e cronogramar as intervenções. Para sistemas hidráulicos, a norma exige inspeções periódicas que variam de verificações visuais simples a testes de estanqueidade complexos. A falha em cumprir a NBR 5674 pode ser usada como argumento para a perda de garantias construtivas (em imóveis novos) e responsabilização do síndico ou gestor em caso de sinistros. A norma também enfatiza a necessidade de documentação: cada intervenção, seja a limpeza de uma caixa de gordura ou a troca de um reparo de válvula, deve ser registrada, criando um histórico de "saúde" da edificação.
+2.2 ABNT NBR 8160: Sistemas Prediais de Esgoto Sanitário
+Especificamente para o foco deste relatório — caixas de gordura e esgoto — a referência técnica absoluta é a ABNT NBR 8160:1999. Esta norma regula o projeto e a execução dos sistemas, mas seus princípios são vitais para a manutenção. Ela define, por exemplo, os critérios de vedação e os componentes obrigatórios de uma caixa de gordura, como o septo removível ou fixo, volume útil e a necessidade de ventilação.
+A NBR 8160 estabelece que a caixa de gordura deve reter a gordura por processos físicos (flotação), impedindo que ela siga para a rede coletora pública. A manutenção, portanto, deve garantir que esses princípios físicos continuem operando. Se uma limpeza incorreta remover o septo, a caixa deixa de funcionar conforme a norma, tornando a edificação irregular. Além disso, a norma proíbe terminantemente a conexão de águas pluviais (calhas) na rede de esgoto, uma patologia comum que deve ser verificada nas inspeções de manutenção.
+2.3 ABNT NBR 15575: Norma de Desempenho e Vida Útil
+A ABNT NBR 15575:2013 introduziu o conceito de Vida Útil de Projeto (VUP). Para sistemas hidrossanitários, a VUP mínima estipulada é de 20 anos. No entanto, a norma é clara ao condicionar essa durabilidade à realização das manutenções preventivas especificadas no Manual de Uso, Operação e Manutenção do imóvel. Ou seja, se a tubulação de PEX ou PVC falhar em 10 anos e não houver registros de manutenção (limpeza de filtros, verificação de pressão, etc.), o construtor pode se eximir de responsabilidade, transferindo o ônus para a gestão do imóvel.
+2.4 Legislação Municipal de Canoas e Regulamentos da CORSAN
+No âmbito local, a operação em Canoas (referência aos imóveis da Penteado e possivelmente unidades do Roister na região metropolitana) deve obedecer ao Código de Limpeza Urbana de Canoas (Lei Nº 4980/2005). Esta lei classifica os resíduos de caixas de gordura de estabelecimentos comerciais como "Resíduos Especiais", cuja coleta, transporte e destinação final são de responsabilidade exclusiva do gerador. O descarte na rede pública ou no lixo comum doméstico é passível de multas pesadas.
+Adicionalmente, a CORSAN (Companhia Riograndense de Saneamento) possui regulamentos estritos sobre a proteção da rede coletora. O lançamento de gordura na rede pública causa obstruções que afetam bairros inteiros. A concessionária tem poder de fiscalização e pode exigir, a qualquer momento, o comprovante de limpeza da caixa de gordura (certificado de destinação) para imóveis comerciais. A falta deste documento pode levar à suspensão do fornecimento de água ou bloqueio do ramal de esgoto até a regularização.
+3. Anatomia e Patologia dos Sistemas Hidráulicos
+Para executar uma manutenção eficaz, é necessário compreender a materialidade e a física dos sistemas. As patologias hidráulicas não são aleatórias; elas seguem princípios de degradação de materiais e dinâmica de fluidos.
+3.1 Tubulações e Conexões: A Ciência dos Materiais
+A longevidade das instalações depende do material empregado e de como ele interage com a água e o ambiente.
+3.1.1 PVC (Policloreto de Vinila)
+O PVC é o material predominante em instalações de esgoto e água fria no Brasil. Sua degradação ocorre principalmente por dois fatores: fotodegradação (se exposto ao sol) e fadiga mecânica.
+Mecanismo de Falha: O PVC rígido sofre com a perda de plastificantes ao longo de décadas, tornando-se quebradiço. Em conexões soldáveis, a falha mais comum é a "solda fria" (erro de execução original) que se manifesta anos depois devido a vibrações ou golpes de aríete. Nas conexões de esgoto com anel de borracha (junta elástica), o anel resseca com o tempo, perdendo a capacidade de vedação e permitindo vazamentos de odores e líquidos.
+Foco da Manutenção: Inspeção visual de juntas expostas em busca de cristais de sais (eflorescência) que indicam microvazamentos e verificação da elasticidade de anéis em caixas de inspeção.
+3.1.2 PEX (Polietileno Reticulado) e Multicamada
+O PEX ganhou mercado pela facilidade de instalação e resistência. É um material flexível que suporta dilatação térmica melhor que o PVC e o cobre, sendo ideal para água quente.
+Mecanismo de Falha: O tubo PEX em si é extremamente durável, mas as conexões metálicas (latão) são o ponto fraco. Em ambientes agressivos ou com água de pH desbalanceado, pode ocorrer a dezincificação do latão, levando à ruptura da conexão. Além disso, o PEX é sensível à luz UV e não pode ficar exposto.
+Foco da Manutenção: Verificação rigorosa dos manifolds (barriletes de distribuição) e conexões visíveis. Reaperto não é usual (são crimpados), mas a substituição preventiva de conexões com sinais de oxidação é recomendada.
+3.1.3 Cobre
+Encontrado em instalações de alto padrão ou mais antigas para água quente.
+Mecanismo de Falha: A corrosão por pites (furos minúsculos) e a corrosão-erosão (causada por alta velocidade da água, acima de 3 m/s) são as principais patologias. A interação com outros metais (ferro, aço galvanizado) sem isolamento dielétrico causa corrosão galvânica acelerada.
+Foco da Manutenção: Monitoramento de manchas verdes (zinabre) nas tubulações aparentes.
+3.2 Fenômenos Hidráulicos Críticos
+3.2.1 Golpe de Aríete (Water Hammer)
+Este fenômeno ocorre quando o fluxo de água é interrompido bruscamente (fechamento rápido de uma válvula ou parada de uma bomba). A energia cinética da água transforma-se em onda de pressão de choque que viaja pela tubulação.
+Consequências: Rompimento de conexões, danos a válvulas e ruídos estrondosos nas paredes.
+Diagnóstico e Solução: Ruídos de batida metálica ao fechar torneiras ou quando a máquina de lavar roupa encerra o ciclo. A manutenção envolve a instalação ou verificação de dispositivos amortecedores de golpe de aríete (vasos de expansão ou pistões de ar) e a verificação da fixação das tubulações (abraçadeiras soltas amplificam o dano).
+3.2.2 Sifonagem e Perda do Fecho Hídrico
+O fecho hídrico é a coluna de água retida no sifão ou vaso sanitário que impede o retorno de gases do esgoto (metano, sulfídrico).
+Causas da Falha:
+Evaporação: Em ralos pouco usados, a água seca.
+Sifonagem Induzida: A descarga de um vaso sanitário pode criar vácuo na tubulação e "sugar" a água do sifão de uma pia próxima se o sistema de ventilação (tubo ventilador) estiver obstruído ou mal dimensionado.
+Diagnóstico: Cheiro de esgoto intermitente ou constante no banheiro/cozinha.
+Manutenção: Reposição periódica de água em ralos secos e verificação da desobstrução das colunas de ventilação no telhado.
+4. Engenharia e Manutenção de Caixas de Gordura
+A caixa de gordura é um dispositivo de tratamento preliminar de efluentes. Sua função é reter, por flotação, óleos e graxas (O&G) provenientes de pias de cozinha, evitando que estes materiais atinjam a rede pública, onde causariam obstruções graves ao solidificarem.
+4.1 Princípios Físicos e Dimensionamento (NBR 8160)
+O funcionamento da caixa de gordura baseia-se na separação gravimétrica. O efluente quente e gorduroso entra na caixa, sofre uma redução brusca de velocidade (aumentando o Tempo de Detenção Hidráulica - TDH) e resfria. A gordura, menos densa que a água, flutua e forma uma crosta na superfície. A água clarificada sai por uma tomada inferior (septo ou Tê invertido).
+A NBR 8160 classifica as caixas por capacidade de retenção:
+Caixa de Gordura Pequena (CGP): Cilíndrica, diâmetro nominal 30cm, capacidade ~18 litros. Para 1 cozinha residencial.
+Caixa de Gordura Simples (CGS): Diâmetro nominal 40cm, capacidade ~31 litros. Para até 2 cozinhas residenciais.
+Caixa de Gordura Dupla (CGD): Diâmetro nominal 60cm, capacidade ~120 litros. Para 2 a 12 cozinhas.
+Caixa de Gordura Especial (CGE): Prismática ou cilíndrica, volume calculado por fórmula específica (V=2N+20, onde N é o número de pessoas servidas). Obrigatória para estabelecimentos como o Roister, onde o volume de efluentes é alto.
+Nota Crítica de Manutenção: A eficiência da caixa depende diretamente do volume livre. Se a crosta de gordura e o lodo de fundo ocuparem mais de 50-60% do volume útil, o tempo de detenção diminui drasticamente, e a gordura começa a ser arrastada para a rede de esgoto (bypass hidráulico), anulando a função do dispositivo.
+4.2 Tipologias de Caixas e suas Patologias
+4.2.1 Caixas de Alvenaria e Concreto
+Comuns em prédios antigos e construções comerciais de grande porte.
+Patologias: O concreto sofre ataque químico pelos ácidos graxos gerados na decomposição da gordura (corrosão ácida), tornando as paredes porosas e friáveis. Trincas devido à movimentação do solo são frequentes, permitindo a exfiltração de esgoto para o solo (contaminação ambiental) e infiltração de água de chuva (sobrecarga do sistema).
+Manutenção Específica: Requerem inspeção estrutural periódica. A limpeza é mais difícil devido à rugosidade das paredes, que retém gordura velha e odores. A impermeabilização deve ser refeita a cada 5-10 anos com argamassas poliméricas ou epóxi.
+4.2.2 Caixas de PVC e Plástico Rotomoldado
+Padrão atual da indústria.
+Vantagens: Superfície lisa (hidrofóbica) que facilita a limpeza; estanqueidade garantida; leveza. Muitas possuem cestos removíveis que simplificam a operação de limpeza manual.
+Patologias: Deformação por calor se houver despejo frequente de água fervente (acima de 60°C). Ressecamento dos anéis de vedação da tampa, permitindo escape de odores. Quebra da tampa se instalada em áreas de tráfego de veículos sem a devida proteção de carga.
+4.3 Metodologias de Limpeza: Análise Comparativa
+A escolha do método de limpeza define a eficiência operacional e o custo da manutenção.
+4.3.1 Limpeza Mecânica Manual (Padrão Residencial e Pequeno Comércio)
+É o método mais comum e, se bem executado, extremamente eficaz.
+Processo: Abertura da caixa, remoção física da crosta sobrenadante (blocos de gordura) e do lodo de fundo.
+Ferramentas: Concha, espátula, sacos de lixo resistentes, EPIs (luvas, máscara, óculos).
+Destinação: O resíduo sólido JAMAIS deve ser descartado no esgoto, ralo ou vaso sanitário. Deve ser ensacado como lixo orgânico. Em Canoas, a coleta domiciliar aceita este resíduo devidamente acondicionado.
+4.3.2 Limpeza Mecânica por Auto-Vácuo (Padrão Comercial/Roister)
+Para volumes grandes (Caixas Especiais), a limpeza manual é inviável e insalubre.
+Processo: Caminhões limpa-fossa equipados com bombas de anel líquido ou lóbulos sugam todo o conteúdo da caixa. Frequentemente, realiza-se o hidrojateamento das paredes e da tubulação a montante e a jusante para remover incrustações.
+Conformidade: A empresa contratada deve fornecer o MTR (Manifesto de Transporte de Resíduos) e o Certificado de Destinação Final, comprovando que o efluente foi tratado em estação licenciada pela FEPAM (Fundação Estadual de Proteção Ambiental Henrique Luiz Roessler - RS). Isso é crucial para a conformidade legal do Roister.
+4.3.3 Biorremediação (Enzimas e Bactérias)
+Uso de produtos biológicos para degradar a gordura in situ.
+Mecanismo: Bactérias selecionadas secretam lipases que quebram as moléculas de gordura em água e CO2.
+Aplicação: Preventiva. Ideal para manutenção de fluxo em tubulações longas e redução de odores.
+Limitações: Não elimina resíduos inorgânicos (plásticos, areia). Tem ação lenta; não desentope caixas já colapsadas. Em cozinhas comerciais com uso intenso de sanitizantes (cloro, quaternário de amônio), a colônia de bactérias pode morrer, inutilizando o tratamento. Deve ser aplicado no período de menor uso (madrugada).
+4.3.4 Limpeza Química (Contraindicada)
+O uso de "Diabo Verde" (soda cáustica) ou água fervente é uma prática nociva. A reação de saponificação (Gordura + Base Forte = Sabão) pode criar blocos sólidos de sabão dentro da tubulação pública, causando obstruções gravíssimas e de difícil remoção. Além disso, a reação é exotérmica e corrosiva, danificando tubos de PVC e anéis de vedação.
+5. Protocolos de Manutenção Preventiva: Procedimentos Operacionais Padrão (POP)
+A seguir, apresentamos os roteiros detalhados para execução das manutenções, segmentados por componente.
+POP-01: Limpeza de Caixa de Gordura (Manual)
+Aplicabilidade: Residências (Penteado Imóveis) e caixas internas menores.
+Frequência: Trimestral (Residencial) / Semanal (Comercial Pequeno Porte).
+Segurança (SMS):
+Utilizar luvas de borracha nitrílica ou PVC de cano longo.
+Utilizar óculos de proteção (risco de respingos contaminados).
+Utilizar máscara PFF2 (proteção contra bioaerossóis e odores fortes).
+Isolar a área para evitar trânsito de pessoas e animais.
+Abertura:
+Remover a tampa com cuidado. Se for de PVC, utilize chave de fenda para desencaixar sem quebrar as bordas. Se for de concreto, utilize ganchos para evitar esmagamento dos dedos.
+Aguardar 2 a 5 minutos para ventilação dos gases acumulados (H2S e Metano).
+Remoção da Crosta (Sobrenadante):
+Com auxílio de uma concha ou pá pequena, retirar a camada sólida de gordura que flutua na superfície.
+Depositar imediatamente em sacos de lixo duplos e resistentes (evitar vazamento de chorume).
+Nota: Se a caixa possuir cesto removível (modelo PVC moderno), retirar o cesto inteiro e esvaziá-lo no saco de lixo.
+Remoção do Lodo (Fundo):
+Verificar se há acúmulo de sólidos (restos de comida, terra) no fundo da caixa. Remover com a concha.
+Limpeza das Paredes:
+Utilizar uma espátula ou escova para raspar a gordura aderida nas paredes internas.
+Enxaguar as paredes com pouca água (balde), evitando agitar excessivamente o conteúdo para não enviar gordura solta para a tubulação de saída.
+Inspeção Final:
+Verificar a integridade do septo (parede divisória ou Tubo T de saída). Se o septo estiver quebrado ou o T tiver caído, a gordura passará direto. Reparo Imediato Obrigatório.
+Verificar se há trincas ou infiltrações (em caixas de alvenaria).
+Fechamento:
+Recolocar a tampa. Limpar as bordas de assentamento para garantir vedação hermética contra odores. Se necessário, aplicar vaselina sólida na borracha de vedação (caixas PVC).
+Descarte:
+Fechar bem os sacos de lixo. Destinar para coleta de lixo orgânico. Nunca jogar na pia, vaso ou bueiro da rua.
+POP-02: Manutenção de Válvulas de Descarga (Hydra e Docol)
+Aplicabilidade: Todos os imóveis. Componente crítico para consumo de água.
+Frequência: Inspeção Semestral / Troca de Reparo Bienal (ou conforme falha).
+O mecanismo interno varia significativamente entre marcas, exigindo procedimentos específicos.
+Diagnóstico de Falhas:
+Vazamento Contínuo no Vaso: Falha na vedação do êmbolo principal ou sede danificada.
+Botão Duro: Mola cansada ou falta de lubrificação no eixo.
+Ciclo Muito Longo/Curto: Regulagem inadequada do parafuso de fluxo ou orifício piloto entupido.
+Procedimento para Válvula Hydra (Deca) - Modelo Max/Clean
+Fechamento: Fechar o registro integrado da própria válvula (parafuso fenda atrás da tecla de acabamento). Girar no sentido horário até travar. Acionar a descarga para aliviar a pressão.
+Acesso: Retirar os parafusos da canopla de acabamento. Remover a canopla.
+Desmontagem: Utilizar a chave estriada plástica (ferramenta específica Hydra) ou chave soquete adequada para desenroscar a tampa frontal de latão.
+Troca de Componentes:
+Retirar o conjunto êmbolo/mola.
+Substituir as vedações de borracha e o anel o-ring da tampa. Recomenda-se trocar o kit completo (reparo original).
+Ponto Crítico: Verificar a Sede (o fundo da válvula onde a borracha veda). Se a sede metálica estiver corroída ou com ranhuras, a troca do reparo não resolverá o vazamento. Neste caso, é necessário usar uma ferramenta de retífica de sede (fresa manual) ou instalar uma "Sede Postiça" de PVC sobre a original.
+Montagem e Regulagem:
+Lubrificar os anéis com vaselina sólida ou graxa de silicone (nunca graxa mineral).
+Remontar o conjunto. Apertar a tampa com firmeza, mas sem excesso para não trincar.
+Abrir o registro integrado (sentido anti-horário) gradualmente. Testar a descarga. O tempo ideal de fluxo é de 6 a 10 segundos. Ajustar a abertura do registro até obter esse tempo ("ajuste fino").
+Procedimento para Válvula Docol
+Fechamento: Fechar o registro integrado.
+Desmontagem: Remover o acabamento. A tampa frontal da Docol geralmente é sextavada.
+Limpeza do Cartucho: As válvulas Docol modernas operam com cartuchos modulares. O principal ponto de falha é o entupimento dos microfuros piloto por sedimentos ou calcário.
+Limpar o cartucho com escova macia e vinagre (para remover calcário) ou substituir o cartucho inteiro se houver desgaste nas vedações.
+Montagem: Inserir o cartucho, rosquear a tampa e ajustar o regulador de vazão externo (se houver).
+POP-03: Limpeza de Sifões e Ralos
+Aplicabilidade: Geral. Prevenção de odores e entupimentos lentos.
+Frequência: Trimestral.
+Sifões:
+Colocar um balde sob a pia.
+Se for sifão com copo (rígido): Desrosquear o copo inferior. Limpar os resíduos acumulados. Verificar a vedação de borracha do copo antes de fechar.
+Se for sifão flexível (sanfonado): Desconectar do tubo de esgoto e da válvula da pia. Lavar internamente com escova cilíndrica. Ao reinstalar, garantir que o tubo forme um "U" profundo para manter o fecho hídrico. Sifões instalados "retos" permitem passagem direta de gás.
+Ralos:
+Remover a grelha. Limpar cabelos e detritos retidos.
+Verificar se o ralo sifonado contém água ("fecho hídrico"). Se estiver seco, adicionar água. Se a água não parar (vazar), o corpo do ralo pode estar trincado.
+Em ralos de chuveiro, limpar a parte interna do desconector (peça que evita cheiro).
+POP-04: Manutenção de Caixas d'Água
+Aplicabilidade: Reservatórios superiores e inferiores.
+Frequência: Semestral (conforme Lei Municipal de Canoas para comércios e recomendação ANVISA).
+Esvaziamento: Fechar o registro de entrada (boia). Consumir a água da caixa até restar um palmo (aprox. 20cm).
+Limpeza Mecânica: Travar a boia para não entrar água. Esfregar paredes e fundo com escova de fibra vegetal ou plástico macio. Não usar sabão, detergente ou escova de aço. Apenas a água remanescente e a força mecânica.
+Remoção: Retirar a água suja com baldes e panos limpos. Evitar empurrar toda a sujeira pela tubulação de saída para não entupir torneiras e chuveiros (fechar a saída antes de limpar).
+Desinfecção: Encher a caixa. Adicionar 1 litro de água sanitária (hipoclorito de sódio a 2,5%) para cada 1.000 litros de água. Aguardar 2 horas. Essa água não deve ser bebida.
+Drenagem: Abrir as torneiras da casa para que essa água clorada desça, desinfetando também as tubulações.
+Retomada: Encher novamente com água potável para consumo. Verificar a regulagem da boia para evitar transbordamento.
+6. Estudos de Caso e Cenários de Aplicação
+A eficácia do plano de manutenção reside na sua adaptação ao contexto de uso.
+6.1 Cenário Comercial: "Roister" (Restaurante/Food Service)
+No contexto do Roister, a carga orgânica é extrema.
+Caixa de Gordura: Deve ser do tipo Especial (CGE). A limpeza manual semanal é mandatória para evitar o colapso. Recomenda-se contrato fixo com empresa de sucção (caminhão vácuo) para intervenção mensal ou bimestral profunda, garantindo a remoção total de lodo de fundo que a limpeza manual não alcança.
+Controle de Pragas: A gordura atrai baratas (Periplaneta americana). A limpeza da caixa deve ser sincronizada com a dedetização.
+Documentação: Manter arquivados os MTRs (Manifestos de Transporte de Resíduos) de cada coleta por 5 anos. A fiscalização ambiental em Canoas é rigorosa com grandes geradores.
+Equipamentos: A manutenção de coifas e drenos de máquinas de gelo (frequente nos logs do Roister) deve ser integrada ao plano hidráulico, pois os drenos de condensação também geram biofilme que entope ralos.
+6.2 Cenário Residencial: "Penteado Imóveis" (Gestão de Locação)
+Para a Penteado Imóveis, o foco é a preservação do ativo e a clareza de responsabilidades.
+Vistoria de Entrada/Saída: É crucial documentar o estado das válvulas de descarga e a limpeza da caixa de gordura. O inquilino deve receber o imóvel com a caixa limpa e é obrigado a devolvê-la limpa.
+Responsabilidade Compartilhada: O inquilino limpa (POP-01); o proprietário conserta rupturas estruturais.
+Prevenção de Sinistros: Em imóveis vagos (comum em carteiras de locação), o monitoramento mensal é vital para evitar o ressecamento de sifões (entrada de cheiro) e a proliferação de insetos. A descarga deve ser acionada em todas as visitas de corretores para movimentar o mecanismo.
+7. Diagnóstico e Resolução de Problemas (Troubleshooting)
+Sintoma Causa Provável Procedimento de Verificação Solução
+Cheiro de Esgoto no Banheiro Sifão sem fecho hídrico Verificar se há água no ralo/sifão. Repor água; verificar se o tubo de ventilação está obstruído (ninho de pássaro no telhado).
+Cheiro de Esgoto na Cozinha Caixa de gordura mal vedada Verificar a tampa da caixa de gordura. Trocar a borracha de vedação da tampa ou aplicar silicone/massa de calafetar.
+Escoamento Lento na Pia Caixa de gordura saturada ou tubulação com gordura Abrir a caixa de gordura. Limpar a caixa (POP-01). Se persistir, hidrojateamento da tubulação.
+Infiltração no Teto (Abaixo) Falha no rejunte ou vazamento na tubulação de esgoto Teste de estanqueidade no box (tapar o ralo e encher de água). Se o nível da água baixar, refazer rejunte/impermeabilização. Se não, verificar tubulação (quebra necessária).
+Conta de Água Alta Vazamento oculto em rede pressurizada Fechar todas as torneiras e olhar o hidrômetro. Se o ponteiro girar, há vazamento. Usar Geofone para localizar sem quebrar tudo.
+Ruído de "Batida" no Cano Golpe de Aríete Fechar torneiras bruscamente e ouvir. Instalar válvula retentora ou amortecedor de golpe de aríete; fixar tubulações soltas.
+Vaso Sanitário "Babando" Válvula de descarga desregulada ou suja Observar filete de água na bacia. Limpeza do êmbolo da válvula e troca de vedantes (POP-02).
+8. Gestão Administrativa e Documental
+A organização é a chave da engenharia de manutenção. A utilização de ferramentas digitais, como sugerido pelos arquivos do "Jarvis" e "Asana", deve ser padronizada.
+8.1 Cronograma e Registro
+Sugere-se a criação de uma Matriz de Manutenção para cada imóvel:
+Colunas: Sistema, Atividade, Frequência, Responsável, Última Data, Próxima Data, Status.
+Evidências: Para cada intervenção, o prestador deve enviar fotos "Antes e Depois" (especialmente para limpeza de caixa de gordura e caixas d'água). Essas fotos devem ser arquivadas digitalmente na pasta do imóvel/unidade.
+8.2 Análise de Custos
+A manutenção preventiva custa, em média, 5 a 10 vezes menos que a corretiva emergencial.
+Exemplo: Um kit de reparo de válvula Hydra custa aprox. R$ 40,00 e leva 30 min para trocar. Um vazamento não detectado nessa válvula pode gerar um acréscimo de R$ 200,00 a R$ 500,00 na conta de água mensalmente.
+Exemplo: A limpeza trimestral preventiva da caixa de gordura (custo mão de obra própria ou baixo valor terceirizado) evita o entupimento da coluna principal do prédio, cujo desentupimento emergencial (hidrojateamento de alta pressão) pode custar acima de R$ 1.500,00.
+9. Conclusão
+A gestão de sistemas hidrossanitários e caixas de gordura exige uma abordagem técnica disciplinada. Não se trata apenas de limpeza, mas de preservar a funcionalidade física e biológica dos sistemas de tratamento e distribuição. Para o Grupo Roister, a manutenção é sinônimo de continuidade operacional e conformidade sanitária. Para a Penteado Imóveis, é garantia de preservação patrimonial e satisfação do cliente.
+A implementação rigorosa dos Procedimentos Operacionais Padrão (POPs) detalhados neste relatório, aliada ao cumprimento das normas ABNT NBR 5674, 8160 e 15575, e da legislação de Canoas, blindará os gestores contra passivos legais, reduzirá custos operacionais a longo prazo e garantirá a salubridade das edificações. Recomenda-se a imediata adoção do cronograma mestre e o treinamento das equipes de zeladoria e manutenção nos protocolos aqui estabelecidos.
+Tabela Resumo de Normas e Referências:
+Norma / Lei Descrição Aplicação Principal
+NBR 5674 Gestão da Manutenção Planejamento e Documentação
+NBR 8160 Esgoto Sanitário Dimensionamento e Critérios de Caixas de Gordura
+NBR 15575 Desempenho (Vida Útil) Responsabilidade e Durabilidade
+Lei Canoas 4980 Código de Limpeza Urbana Descarte de Resíduos de Gordura
+Res. CORSAN Regulamento de Serviços Proteção da Rede Coletora e Fiscalização

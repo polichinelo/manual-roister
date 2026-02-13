@@ -1,0 +1,15 @@
+COMANDO GOOGLE ANTIGRAVITY 
+
+3. O Comando para Expandir (O Prompt Antigravity)
+Caso queiras gerar mais páginas detalhadas (ex: uma página só sobre "Fornos Combinados") ou atualizar o conteúdo usando outra IA, usa este prompt para manter o estilo:
+
+Prompt:
+"Atue como um Especialista em UX/UI para Dashboards Corporativos. Tenho um texto técnico sobre [INSERIR TEMA, EX: Manutenção de Ar Condicionado].
+
+Crie um código HTML usando Tailwind CSS via CDN.
+
+Estilo: Use o mesmo design system 'TechService': fundo slate-50, cartões brancos com sombras suaves (shadow-sm), títulos em Slate-900 (Inter font) e ícones FontAwesome.
+
+Estrutura: Não crie a página inteira, crie apenas o conteúdo que vai dentro da tag <main>. Use grids responsivos.
+
+Conteúdo: Transforme o texto técnico em Checklists visuais e 'Alert Boxes' para riscos. Se houver números, destaque-os como métricas grandes."
